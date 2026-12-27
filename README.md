@@ -62,3 +62,4 @@ Set the daylight saving indicator on from day one and build one clock group per 
 Softperfect World Time Pro is a product of Softperfect and the name is used here for identification only. This interview reflects one user's experience and does not imply endorsement by the vendor.
 
 <!-- m:5605b4a8ae -->
+
